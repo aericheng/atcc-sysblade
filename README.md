@@ -4,6 +4,18 @@
 
 [**English**](README.en.md) · [**Live demo**](https://sysblade-atcc.vercel.app) · [**技術白皮書 v1.3**](docs/whitepaper.md) · [**精煉版 v1.3**](docs/whitepaper_restructured.md) · [**實作計畫 v2.0**](docs/BBU_IMPLEMENTATION_PLAN.md) · [**RD Brief**](docs/RD_BRIEF.md) · [**Investor Brief**](docs/INVESTOR_BRIEF.md) · [**關於 ATCC 大賽**](https://atcc.co/)
 
+## 團隊與分工
+
+本作品是 **5 人團隊**參加第 23 屆 ATCC 的成果。概念發想、商業模式設計與策略論述由團隊共同完成。
+
+本 repo 由鄭名翔([@aericheng](https://github.com/aericheng))開發與維護。我是團隊中唯一的技術成員,負責全部軟體與韌體骨架:
+
+- 電池物理模擬(PyBaMM)與電池壽命預測模型的訓練、ONNX INT8 量化
+- 產品網站(Next.js):首頁、`/twin`、`/tco`、`/dashboard`
+- V1-V8 與 XCHECK 驗證腳本
+- STM32 韌體骨架(`firmware/stm32_hybrid_control/`)
+- 賽後的技術勘誤與數字重新查核
+
 ## 專案狀態(2026-07)
 
 **第 23 屆 ATCC 全國決賽亞軍(2026-07-05)— repo 進入 archive / maintenance 模式。** 本倉儲保留完整的競賽成果與可重現工程資產;所有 headline 數字由自動化驗證鏈鎖定(見下方「驗證鏈總覽」),`make verify` 一條命令可全部重跑。

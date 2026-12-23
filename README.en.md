@@ -6,6 +6,18 @@
 
 > This is a translation of the canonical Chinese [README.md](README.md). Headline numbers are pinned to the Chinese version by CI (`scripts/check_whitepaper_numbers.py`); if the two ever disagree, the Chinese version wins.
 
+## Team and roles
+
+This is the work of a **five-person team** in the 23rd ATCC competition. The concept, business model and strategy were developed jointly by the team.
+
+This repository is developed and maintained by Ming-Siang Cheng ([@aericheng](https://github.com/aericheng)). I was the team's only technical member and wrote all of the software and the firmware skeleton:
+
+- Battery physics simulation (PyBaMM), and training and ONNX INT8 quantisation of the battery-life prediction models
+- Product website (Next.js): the home page, `/twin`, `/tco` and `/dashboard`
+- The V1-V8 and XCHECK validation scripts
+- STM32 firmware skeleton (`firmware/stm32_hybrid_control/`)
+- Post-competition technical errata and re-checking of the numbers
+
 ## Project status (2026-07)
 
 **National runner-up, 23rd ATCC finals (2026-07-05) — the repo is now in archive / maintenance mode.** It preserves the complete competition deliverables and reproducible engineering assets; every headline number is locked to an automated validation chain (see "Validation chains" below) and can be re-run with a single `make verify`.
